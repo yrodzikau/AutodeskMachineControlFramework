@@ -272,6 +272,7 @@ typedef void * LibMCDriver_ScanLab_pvoid;
 #define LIBMCDRIVER_SCANLAB_ERROR_MODIFIEDLASERPOWEROUTOFRANGE 1167 /** Modified laser power is outside of the calibrated laser power range. */
 #define LIBMCDRIVER_SCANLAB_ERROR_LASERPOWEROUTOFRANGE 1168 /** Laser power is outside of the calibrated laser power range. */
 #define LIBMCDRIVER_SCANLAB_ERROR_INVALIDLASERPOWERPOLICY 1169 /** Invalid laser power policy. */
+#define LIBMCDRIVER_SCANLAB_ERROR_RECORDINGREADOUTNOTSTARTED 1170 /** The incremental readout of the recording has not been started. */
 
 /*************************************************************************************************************************
  Error strings for LibMCDriver_ScanLab
@@ -456,6 +457,7 @@ inline const char * LIBMCDRIVER_SCANLAB_GETERRORSTRING (LibMCDriver_ScanLabResul
     case LIBMCDRIVER_SCANLAB_ERROR_MODIFIEDLASERPOWEROUTOFRANGE: return "Modified laser power is outside of the calibrated laser power range.";
     case LIBMCDRIVER_SCANLAB_ERROR_LASERPOWEROUTOFRANGE: return "Laser power is outside of the calibrated laser power range.";
     case LIBMCDRIVER_SCANLAB_ERROR_INVALIDLASERPOWERPOLICY: return "Invalid laser power policy.";
+    case LIBMCDRIVER_SCANLAB_ERROR_RECORDINGREADOUTNOTSTARTED: return "The incremental readout of the recording has not been started.";
     default: return "unknown error";
   }
 }
